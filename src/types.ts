@@ -19,4 +19,4 @@ export interface Equipment {
     name: string;
     status: Status;
     borrowedBy?: string;
-} // TODO CP1
+} 
